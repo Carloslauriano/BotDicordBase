@@ -7,7 +7,7 @@
 // Ele é responsável por executar os comandos do bot.
 // Remover este arquivo fará com que o sistema de comandos pare de funcionar.
 
-mport { Events } from "discord.js";
+import { Events } from "discord.js";
 
 export const name = Events.InteractionCreate
 
@@ -34,4 +34,3 @@ export const execute = async (interaction: any) => {
     }
   }
 }
-
